@@ -6,7 +6,6 @@ This method requires every developer working on your project to have a locally i
 The following example assumes that your existing application and the Flutter module are in sibling directories. If you have a different directory structure, you may need to adjust the relative paths.
 
 ```
-content_copy
 some/path/
 ├── my_flutter/
 │   └── .ios/
